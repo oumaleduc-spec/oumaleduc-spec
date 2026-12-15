@@ -1,22 +1,32 @@
-# Ouma Leduc
+![Ouma Leduc — Understand. Create. Experiment.](assets/banner.svg)
 
-**Understand. Create. Experiment.**
+# Hi, I'm Ouma
 
 MSc Innovation, Digital Marketing and Data Analytics student at emlyon business school, Paris. I explore human behaviour through data, design and AI-assisted development, turning questions into practical digital projects.
 
-[Explore my portfolio](https://ouma-portfolio.pages.dev) · Open to final-year internship opportunities in 2027
+**[Explore my portfolio](https://ouma-portfolio.pages.dev)** · Open to final-year internship opportunities in 2027
 
-## Selected projects
+## 01 / Selected development projects
+
+| Project | What I built | Explore |
+| --- | --- | --- |
+| Acid Editorial | Bilingual static portfolio, interactive project discovery and editable content | [Source showcase](https://github.com/oumaleduc-spec/ouma-portfolio-source) · [Live portfolio](https://ouma-portfolio.pages.dev) |
+| InsultHub | Multilingual Django community prototype with authentication, posts, comments and likes | [Source showcase](https://github.com/oumaleduc-spec/insulthub-showcase) · [Live prototype (18+)](https://oumaleduc.pythonanywhere.com/) |
+| Atelier Artiste | Trilingual artist website with static generation, content management and multilingual SEO | [Source showcase](https://github.com/oumaleduc-spec/atelier-artiste-showcase) · [Live website](https://atelier-artiste.pages.dev) |
+
+The source showcases are documented, locally tested demonstration versions, separate from production deployments.
+
+## 02 / Data & business projects
 
 | Project | Focus | Tools |
 | --- | --- | --- |
-| [Acid Editorial](https://ouma-portfolio.pages.dev) | Bilingual personal portfolio with an interactive travel journal and editable content | HTML, CSS, JavaScript, Python, Sveltia CMS, Cloudflare Pages |
-| [Atelier Artiste](https://atelier-artiste.pages.dev) | Trilingual artist website with autonomous content management | GitHub, Sveltia CMS, Cloudflare Pages |
-| [Airbnb NYC](https://ouma-portfolio.pages.dev/#projects) | Team business intelligence project; host quality and review prioritisation | Power BI, Power Query, DAX |
-| [Skyward Airlines](https://ouma-portfolio.pages.dev/#projects) | Team dashboard exploring passenger satisfaction | Tableau |
-| Marketing operations | Excel-based follow-up tracking and process automation for an international influencer marketing team | Excel, reporting, workflow design |
+| Airbnb NYC | Team BI project: host quality and review prioritisation | Power BI, Power Query, DAX |
+| Skyward Airlines | Team dashboard exploring passenger satisfaction | Tableau |
+| Marketing operations | Influencer follow-up tracking and process automation | Excel, reporting, workflow design |
 
-## My toolkit
+[Discover the case studies in my portfolio](https://ouma-portfolio.pages.dev/#projects)
+
+## 03 / Toolkit
 
 - **Independent practice:** Power BI, Excel, reporting and workflow organisation.
 - **Collaborative analytics projects:** Tableau, Power Query and DAX.
@@ -25,7 +35,7 @@ MSc Innovation, Digital Marketing and Data Analytics student at emlyon business 
 
 I use AI as a development partner to prototype, iterate and test digital experiences. I distinguish tools I use independently from those I work with collaboratively or with AI assistance.
 
-## Currently exploring
+## 04 / Currently exploring
 
 Customer insights, data visualisation, digital product design, automation and virtual fashion research.
 
@@ -33,4 +43,4 @@ French native · English B2 · Spanish B2
 
 ---
 
-[Portfolio — Acid Editorial](https://ouma-portfolio.pages.dev)
+[Professional portfolio](https://ouma-portfolio.pages.dev)
