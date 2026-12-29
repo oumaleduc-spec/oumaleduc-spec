@@ -13,6 +13,7 @@ MSc Innovation, Digital Marketing and Data Analytics student at emlyon business 
 | Acid Editorial | Bilingual static portfolio, interactive project discovery and editable content | [Source showcase](https://github.com/oumaleduc-spec/ouma-portfolio-source) · [Live portfolio](https://ouma-portfolio.pages.dev) |
 | InsultHub | Multilingual Django community prototype with authentication, posts, comments and likes | [Source showcase](https://github.com/oumaleduc-spec/insulthub-showcase) · [Live prototype (18+)](https://oumaleduc.pythonanywhere.com/) |
 | Atelier Artiste | Trilingual artist website with static generation, content management and multilingual SEO | [Source showcase](https://github.com/oumaleduc-spec/tania-fuenzalida-diaz-showcase) · [Live website](https://tania-fuenzalida-diaz.art) |
+| Olivier Leduc — Gestalt | Responsive website redesign for a therapy practice, online booking and technical SEO migration | [Live website](https://olivierleduc-gestalt.fr/) · Private production source |
 
 The source showcases are documented, locally tested demonstration versions, separate from production deployments.
 
